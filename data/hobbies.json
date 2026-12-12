@@ -1,0 +1,56 @@
+[
+  {
+    "id": "range",
+    "date": "2026",
+    "endDate": null,
+    "location": "",
+    "title": "A Day at the Range",
+    "description": "",
+    "category": "Personal Moments",
+    "coverImage": "images/hobbies/range/photo-1.webp",
+    "images": [
+      "images/hobbies/range/photo-1.webp",
+      "images/hobbies/range/photo-2.webp",
+      "images/hobbies/range/photo-3.webp"
+    ],
+    "imageCaptions": [
+      "A visit to the indoor range",
+      "A view from the range booth",
+      "Another moment at the range"
+    ],
+    "layout": "portraits",
+    "links": [],
+    "featured": false
+  },
+  {
+    "id": "jiu-jitsu",
+    "date": "2025",
+    "endDate": null,
+    "location": "",
+    "title": "Jiu-Jitsu",
+    "category": "Personal Moments",
+    "description": "A few moments from the competition mats and the sidelines.",
+    "links": [],
+    "featured": false,
+    "images": [
+      "images/journey/jiu-jitsu/39.webp",
+      "images/journey/jiu-jitsu/38.webp",
+      "images/journey/jiu-jitsu/44.webp",
+      "images/journey/jiu-jitsu/40.webp",
+      "images/journey/jiu-jitsu/41.webp",
+      "images/journey/jiu-jitsu/42.webp",
+      "images/journey/jiu-jitsu/43.webp"
+    ],
+    "coverImage": "images/journey/jiu-jitsu/39.webp",
+    "imageCaptions": [
+      "With a fellow competitor after a match",
+      "A medal at the tournament",
+      "On the competition mat",
+      "Posing with medals",
+      "A view from the sidelines",
+      "After the competition",
+      "A medal hanging in the car"
+    ],
+    "layout": "album"
+  }
+]

@@ -1,0 +1,260 @@
+[
+  {
+    "id": "humanoids",
+    "date": "2026-12-06",
+    "endDate": "2026-12-09",
+    "location": "Santa Clara, California, USA",
+    "title": "Humanoids 2026",
+    "description": "I reconnected with colleagues in Santa Clara and met researchers who share my passion for building humanoid robots.",
+    "category": "Conferences",
+    "coverImage": "images/journey/humanoids-2026/21.webp",
+    "images": [
+      "images/journey/humanoids-2026/21.webp",
+      "images/journey/humanoids-2026/18.webp",
+      "images/journey/humanoids-2026/11.webp",
+      "images/journey/humanoids-2026/19.webp",
+      "images/journey/humanoids-2026/16.webp",
+      "images/journey/humanoids-2026/17.webp",
+      "images/journey/humanoids-2026/12.webp",
+      "images/journey/humanoids-2026/13.webp",
+      "images/journey/humanoids-2026/14.webp",
+      "images/journey/humanoids-2026/15.webp"
+    ],
+    "imageCaptions": [
+      "Presenting our KeyBoT poster at the workshop as a co-author.",
+      "A group photo with my DYROS labmates.",
+      "I had the privilege of paying tribute to my late advisor, Prof. Jaeheung Park, at a commemorative session in his honor.",
+      "With the ROBROS team at the conference entrance.",
+      "Meeting Olaf in person for the first time!",
+      "Olaf's distinctive gait gave me so many ideas for designing locomotion policies that bring a character's personality to life.",
+      "Waiting on the Caltrain platform for the train to San Francisco.",
+      "Visiting the Stanford Robotics Center (SRC).",
+      "Beside Rodin's The Burghers of Calais at Stanford.",
+      "Trying on a cap at the Stanford gift shop. Does it suit me?"
+    ],
+    "layout": "album",
+    "links": [],
+    "featured": true,
+    "videos": []
+  },
+  {
+    "id": "remembrance",
+    "date": "2026-12",
+    "endDate": null,
+    "location": "Santa Clara, California, USA",
+    "title": "In Memory of Prof. Jaeheung Park",
+    "description": "I was honored to share memories of my late advisor with the humanoid robotics community at Humanoids 2026.",
+    "category": "Visits & People",
+    "coverImage": null,
+    "images": [],
+    "imageCaptions": [],
+    "layout": "auto",
+    "links": [],
+    "featured": true,
+    "draft": true
+  },
+  {
+    "id": "corl",
+    "date": "2026-11-09",
+    "endDate": "2026-11-12",
+    "location": "Austin, Texas, USA",
+    "title": "CoRL 2026",
+    "description": "In Austin, I exchanged ideas with robot learning researchers about new approaches to humanoid whole-body control and loco-manipulation.",
+    "category": "Conferences",
+    "coverImage": "images/journey/corl-2026/02.webp",
+    "images": [
+      "images/journey/corl-2026/02.webp",
+      "images/journey/corl-2026/01.webp",
+      "images/journey/corl-2026/05.webp",
+      "images/journey/corl-2026/08.webp",
+      "images/journey/corl-2026/03.webp",
+      "images/journey/corl-2026/04.webp",
+      "images/journey/corl-2026/06.webp",
+      "images/journey/corl-2026/07.webp",
+      "images/journey/corl-2026/09.webp"
+    ],
+    "imageCaptions": [
+      "Presenting our Mimic 2object workshop poster as first author.",
+      "Trying on the ORIGAMI glove at CoRL.",
+      "A selfie with DYNA Taku.",
+      "Networking with the Persona AI team at CoRL 2026.",
+      "Visiting the robotics building at the University of Texas at Austin.",
+      "A selfie with Prof. Chelsea Finn right after the CoRL 2026 panel discussion.",
+      "Meeting Sprout, Amazon's humanoid robot, for the first time.",
+      "Picking up a T-shirt in front of Atlas at the Boston Dynamics booth.",
+      "Meeting Tesla Optimus in person!"
+    ],
+    "layout": "album",
+    "links": [
+      {
+        "label": "Conference",
+        "url": "https://www.corl.org/"
+      }
+    ],
+    "featured": true,
+    "videos": [
+      {
+        "src": "images/journey/corl-2026/10.mp4",
+        "poster": "images/journey/corl-2026/10.webp",
+        "label": "Optimus demonstration"
+      },
+      {
+        "src": "images/journey/corl-2026/00.mp4",
+        "poster": "images/journey/corl-2026/00.webp",
+        "label": "Riding in the Tesla Cybercab"
+      }
+    ]
+  },
+  {
+    "id": "robros",
+    "date": "2026-07",
+    "endDate": null,
+    "location": "South Korea",
+    "title": "Working with IGRIS-C at ROBROS",
+    "description": "I joined the Motor Intelligence Team at ROBROS as a reinforcement learning engineer, starting a new chapter in industrial humanoid robotics.",
+    "category": "Milestones",
+    "coverImage": "images/journey/igrisc/6.webp",
+    "images": [
+      "images/journey/igrisc/6.webp",
+      "images/journey/igrisc/3.webp",
+      "images/journey/igrisc/4.webp",
+      "images/journey/igrisc/2.webp",
+      "images/journey/igrisc/5.webp",
+      "images/journey/igrisc/1.webp"
+    ],
+    "imageCaptions": [
+      "I can now hit the E-stop on five or more robots at once. Cue the evil grin.",
+      "My favorite, No. 15, taking a well-earned break. I made it a little face!",
+      "Meeting the AGIBOT A3 while exhibiting at ROBOWORLD at KINTEX in Ilsan, South Korea.",
+      "Our robots lined up and ready for action. Giving Figure AI a run for its money, don’t you think?",
+      "This is how we get our robots ready.",
+      "Meeting the newly built No. 28 for the first time. For some reason, No. 28 was trembling a little."
+    ],
+    "layout": "album",
+    "links": [
+      {
+        "label": "ROBROS",
+        "url": "https://www.robros.co.kr/en"
+      }
+    ],
+    "featured": false,
+    "videos": [
+      {
+        "src": "images/journey/igrisc/trial-1.mp4",
+        "poster": "images/journey/igrisc/trial-1.webp",
+        "label": "When the middle finger has a mind of its own."
+      },
+      {
+        "src": "images/journey/igrisc/trial-2.mp4",
+        "poster": "images/journey/igrisc/trial-2.webp",
+        "label": "The moment IGRIS-C is ready to drill."
+      }
+    ]
+  },
+  {
+    "id": "icra",
+    "date": "2026-06-01",
+    "endDate": "2026-06-05",
+    "location": "Vienna, Austria",
+    "title": "ICRA 2026",
+    "highlightLabel": "Oral Presentation",
+    "highlightSummary": "I presented TOLEBI, our work on fault-tolerant bipedal locomotion, in the Humanoid Robots session.",
+    "description": "On June 3, I presented TOLEBI, our work on fault-tolerant bipedal locomotion, in the Humanoid Robots session in Vienna.",
+    "category": "Conferences",
+    "coverImage": "images/journey/icra-2026/01.webp",
+    "images": [
+      "images/journey/icra-2026/01.webp",
+      "images/journey/icra-2026/03.webp",
+      "images/journey/icra-2026/05.webp",
+      "images/journey/icra-2026/04.webp",
+      "images/journey/icra-2026/07.webp",
+      "images/journey/icra-2026/06.webp",
+      "images/journey/icra-2026/02.webp"
+    ],
+    "imageCaptions": [
+      "Giving an oral presentation on TOLEBI in the Humanoid Robots session at ICRA 2026 in Vienna.",
+      "A group photo with my DYROS labmates at the I Love Robotics sign.",
+      "At the ICRA 2026 photo wall",
+      "A selfie with Hyeonjun Park, Ph.D. at the poster session.",
+      "Dinner with people I met at a networking event.",
+      "With my DYROS labmates in front of the Vienna State Opera.",
+      "On Mozart Street."
+    ],
+    "captionHighlights": {
+      "images/journey/icra-2026/01.webp": { "text": "oral presentation" },
+      "images/journey/icra-2026/04.webp": {
+        "text": "Hyeonjun Park, Ph.D.",
+        "url": "https://sites.google.com/view/hyeonjun/home?authuser=0"
+      }
+    },
+    "layout": "album",
+    "links": [
+      {
+        "label": "TOLEBI",
+        "url": "https://hokyun-lee.github.io/TOLEBI/"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "humanoids-2025",
+    "date": "2025-09-30",
+    "endDate": "2025-10-02",
+    "location": "Seoul, South Korea",
+    "title": "Humanoids 2025",
+    "category": "Conferences",
+    "description": "A few moments with friends and humanoid robots on the exhibition floor at COEX.",
+    "links": [],
+    "featured": false,
+    "images": [
+      "images/journey/humanoids-2025/25.webp",
+      "images/journey/humanoids-2025/29.webp",
+      "images/journey/humanoids-2025/28.webp",
+      "images/journey/humanoids-2025/26.webp",
+      "images/journey/humanoids-2025/27.webp",
+      "images/journey/humanoids-2025/24.webp",
+      "images/journey/humanoids-2025/photo-2.webp"
+    ],
+    "coverImage": "images/journey/humanoids-2025/25.webp",
+    "imageCaptions": [
+      "With TOCABI at the Blue Robin booth.",
+      "Humanoids 2025 entrance",
+      "Demonstrating TOCABI’s bipedal locomotion in front of the booth.",
+      "A group photo with our professor and all the students at DYROS.",
+      "With my labmates who ran the booth with me. Thanks for all your hard work, everyone!",
+      "TOCABI with illuminated sensors.",
+      "With IGRIS-C in front of the ROBROS booth. ROBROS was founded by DYROS alumni."
+    ],
+    "layout": "album",
+    "videos": []
+  },
+  {
+    "id": "avatar",
+    "date": "2021-09",
+    "endDate": "2022-11",
+    "location": "Miami, Florida, USA",
+    "endLocation": "Long Beach, California, USA",
+    "stageLabels": ["Semifinals", "Finals"],
+    "title": "ANA Avatar XPRIZE",
+    "description": "Together with Team SNU, I helped build and deploy a humanoid avatar system for the finals.",
+    "category": "Lab & Team",
+    "coverImage": "images/journey/avatar-2022/20.webp",
+    "images": [
+      "images/journey/avatar-2022/20.webp",
+      "images/journey/avatar-2022/photo-1.webp",
+      "images/journey/avatar-2022/photo-2.webp",
+      "images/foot-operated.png",
+      "images/Intuitive.png"
+    ],
+    "imageCaptions": [
+      "Team SNU with TOCABI at the 2022 ANA Avatar XPRIZE finals. I’m the one with blond hair!",
+      "A group photo of the whole team gathered around TOCABI in our lab.",
+      "Team SNU during testing for the 2021 ANA Avatar XPRIZE semifinals. I’m in the front row, second from the right.",
+      "The foot-operated interface I developed in action, controlling TOCABI’s mobile platform with Mecanum wheels.",
+      "How we evaluated our avatar system in our paper published in the International Journal of Social Robotics (SORO)."
+    ],
+    "layout": "album",
+    "links": [],
+    "featured": false
+  }
+]
