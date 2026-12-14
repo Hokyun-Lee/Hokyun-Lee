@@ -192,6 +192,36 @@ footer { padding:32px 0; font-size:13px }
  .tocabi-photos a:first-child,.tocabi-photos a:last-child { grid-column:span 2 }
 }
 #highlights p strong { color:var(--blue); font-weight:700 }
+.oral-presentation {
+  --oral-rainbow:#b91c1c 0%,#a64000 8%,#796000 16%,#08783c 24%,#1756b8 32%,#7541b5 42%,#b91c1c 50%;
+  --oral-wash:linear-gradient(90deg,#f9edf4,#edf0fc);
+  display:inline-block; padding:1px 7px; border-radius:5px; background-image:var(--oral-wash);
+  font-weight:700; line-height:1.4; text-transform:none; letter-spacing:normal;
+}
+:root[data-theme="dark"] .oral-presentation, dialog .oral-presentation {
+  --oral-rainbow:#ff8895 0%,#ffb475 8%,#ffe06f 16%,#87e7a4 24%,#86caff 32%,#d4a5ff 42%,#ff8895 50%;
+  --oral-wash:linear-gradient(90deg,#332538,#242d43);
+}
+@supports (background-clip:text) {
+  .oral-presentation {
+    background-image:repeating-linear-gradient(90deg,var(--oral-rainbow)), var(--oral-wash);
+    background-size:200% 100%, 100% 100%;
+    background-clip:text, border-box;
+    -webkit-text-fill-color:transparent;
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .oral-presentation { animation:oral-rainbow 4s linear infinite }
+  }
+  @media (forced-colors:active) {
+    .oral-presentation {
+      background-image:none; -webkit-text-fill-color:currentColor; animation:none;
+    }
+  }
+}
+@keyframes oral-rainbow {
+  from { background-position:0% 50%, center }
+  to { background-position:100% 50%, center }
+}
 
 .featured article { display:flex; flex-direction:column }
 .featured small { text-transform:none; letter-spacing:.02em; font-size:14px; color:var(--muted) }

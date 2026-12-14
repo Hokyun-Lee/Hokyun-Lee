@@ -42,7 +42,7 @@ function view(event, index) {
       return
     }
     const linked = highlight.url?.startsWith('https://')
-    const emphasis = node(linked ? 'a' : 'strong', highlight.text)
+    const emphasis = node(linked ? 'a' : 'strong', highlight.text, highlight.className)
     if (linked) {
       emphasis.href = highlight.url
       emphasis.target = '_blank'
@@ -113,15 +113,16 @@ function entry(event) {
     })
   }
   const heading = node('h3', event.title)
-  const description = node('p', event.description)
+  const description = node('p', (highlights && event.highlightSummary) || event.description)
+  if (event.highlightLabel) {
+    description.prepend(node('strong', event.highlightLabel, event.highlightClass), ' \u2014 ')
+  }
   if (highlights) {
     const link = node('a')
     link.href = 'journey.html#' + event.id
     const cover = event.coverImage || event.images?.[0]
     link.append(cover ? photo(cover, event.imageCaptions?.[event.images?.indexOf(cover)] || event.title) :
       node('div', event.id === 'remembrance' ? 'In memoriam' : event.location.split(',')[0], 'placeholder'), meta, heading)
-    if (event.highlightSummary) description.textContent = event.highlightSummary
-    if (event.highlightLabel) description.prepend(node('strong', event.highlightLabel), ' \u2014 ')
     article.append(link, description)
   } else {
     article.id = event.id
